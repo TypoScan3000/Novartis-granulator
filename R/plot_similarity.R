@@ -13,7 +13,7 @@
 # limitations under the License.
 
 
-#'@title Plot reference profile similariy matrix
+#'@title Plot reference profile similarity matrix
 #'
 #'@description \code{plot_similarity} plots cell type similarity matrix by
 #'computing the Kendall rank correlations between cell type expression profiles.
@@ -25,7 +25,7 @@
 #'Each signature matrix should be a genes (rows) by cell types (columns) data
 #'frame containing TPM-normalized gene expression values of signature genes.
 #'
-#'@return Plot showing the Kendall rank correlations similariy matrix.
+#'@return Plot showing the Kendall rank correlations similarity matrix.
 #'
 #'@import ggplot2
 #'@importFrom magrittr %>%
@@ -72,9 +72,9 @@ plot_similarity <- function(sigMatrix){
         if (any(is.na(sigMatrix[[i]])))
             stop("sigMatrix should not contain missing values.")
         if (any(sigMatrix[[i]]<0))
-            stop("sigMatrix should not contain missing values.")
+            stop("sigMatrix should not contain negative values.")
         if (nrow(sigMatrix[[i]]) <= ncol(sigMatrix[[i]]))
-            stop("in sigMatrix the number of genes should be equal or greater then number of cell types.")
+            stop("in sigMatrix the number of genes should be equal or greater than number of cell types.")
     }
 
     if (is.matrix(sigMatrix))

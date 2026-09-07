@@ -2,7 +2,7 @@
 % Please edit documentation in R/plot_similarity.R
 \name{plot_similarity}
 \alias{plot_similarity}
-\title{Plot reference profile similariy matrix}
+\title{Plot reference profile similarity matrix}
 \usage{
 plot_similarity(sigMatrix)
 }
@@ -12,7 +12,7 @@ Each signature matrix should be a genes (rows) by cell types (columns) data
 frame containing TPM-normalized gene expression values of signature genes.}
 }
 \value{
-Plot showing the Kendall rank correlations similariy matrix.
+Plot showing the Kendall rank correlations similarity matrix.
 }
 \description{
 \code{plot_similarity} plots cell type similarity matrix by

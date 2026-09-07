@@ -26,7 +26,7 @@
 
 #'@title Signature matrix for deconvolution of PBMCs in 13 cell types
 #'@description A dataset containing the TPM-normalized RNA-seq gene expression
-#'values for signature genes of 17 PBMCs.
+#'values for signature genes of 13 PBMCs.
 #'@format A matrix with 1296 rows (genes) and 13 variables (cell types)
 #'@usage data(sigMatrix_ABIS_S1)
 #'@references Monaco et al. (2019) Cell Reports 26, 1627–1640
@@ -36,7 +36,7 @@
 
 #'@title Signature matrix for deconvolution of PBMCs in 11 cell types
 #'@description A dataset containing the TPM-normalized RNA-seq gene expression
-#'values for signature genes of 17 PBMCs.
+#'values for signature genes of 11 PBMCs.
 #'@format A matrix with 1296 rows (genes) and 11 variables (cell types)
 #'@usage data(sigMatrix_ABIS_S2)
 #'@references Monaco et al. (2019) Cell Reports 26, 1627–1640
@@ -46,7 +46,7 @@
 
 #'@title Signature matrix for deconvolution of PBMCs in 9 cell types
 #'@description A dataset containing the TPM-normalized RNA-seq gene expression
-#'values for signature genes of 17 PBMCs.
+#'values for signature genes of 9 PBMCs.
 #'@format A matrix with 1296 rows (genes) and 9 variables (cell types)
 #'@usage data(sigMatrix_ABIS_S3)
 #'@references Monaco et al. (2019) Cell Reports 26, 1627–1640
@@ -67,8 +67,8 @@
 #'GEO}
 "bulkRNAseq_ABIS"
 
-#'@title PBMCS true cell type proprotions (ABIS dataset)
-#'@description Public dataset (GSE107011)containing the true proportions for 
+#'@title PBMCS true cell type proportions (ABIS dataset)
+#'@description Public dataset (GSE107011) containing the true proportions for 
 #'all combinations of cell types (PBMCs) for 12 individuals.
 #'@format A matrix with 12 rows (samples) and 24 variables (cell types)
 #'@usage data(groundTruth_ABIS)

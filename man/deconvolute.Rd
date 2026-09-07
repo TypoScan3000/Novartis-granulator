@@ -26,7 +26,7 @@ regression model. Adapted from Abas et al. (2009)}
 \item{qprogwc: quadratic programming non-negative and sum-to-one constraints.
 Adapted from Gong et al. (2015)}
 \item{dtangle: wrapper for the cell deconvolution function \code{\link[dtangle]{dtangle}}
-form the package \pkg{dtangle}}
+from the package \pkg{dtangle}}
 \item{rls: robust linear regression. Adapted from Monaco
 et al. (2019)}
 \item{svr: support vector regression. Adapted from Newman et al.

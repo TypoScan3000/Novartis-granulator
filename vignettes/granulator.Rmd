@@ -189,7 +189,7 @@ to minimize computation time. Every reference profile matrix is tested in combin
 decon <- deconvolute(m = bulkRNAseq_ABIS, sigMatrix = sigList)
 ```
 
-For each reference profile and method combination, the function returns the estimated cell type `coefficients` and `proportions` (in percentage). Although there may be slightly negative proportions, significant negative values means that deconvolution mehtods fails to converge on a 
+For each reference profile and method combination, the function returns the estimated cell type `coefficients` and `proportions` (in percentage). Although there may be slightly negative proportions, significant negative values means that deconvolution methods fail to converge on a 
 biological meaningful solution, and the reference profile matrix should be further refined.
 
 We can look at the cell type proportions computed by the support vector regression model (`svr`) using the `sigMatrix_ABIS_S0` reference profile:

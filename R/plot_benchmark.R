@@ -18,7 +18,7 @@
 #'@description \code{plot_benchmark} plots the median correlation scores 
 #'between estimated and measured cell types across methods and cell types.
 #'
-#'@param benchmarked List: output object from function \code{benchmarked}.
+#'@param benchmarked List: output object from function \code{benchmark}.
 #'
 #'@param metric Character: the metric of evaluation. Options include Pearson
 #'Correlation Coefficient ('pcc'), Concordance Correlation Coefficient ('ccc'), 
@@ -40,11 +40,11 @@
 #'decon <- deconvolute(m = bulkRNAseq_ABIS, 
 #'sigMatrix = sigMatrix_ABIS_S0)
 #'
-#'# bechmark
+#'# benchmark
 #'bench<- benchmark(deconvoluted = decon, 
 #'ground_truth = groundTruth_ABIS)
 #'
-#'# plot bechmark
+#'# plot benchmark
 #'plot_benchmark(benchmarked = bench, 
 #'metric = 'pcc')
 #'
@@ -56,7 +56,7 @@ plot_benchmark <- function(benchmarked, metric = 'pcc'){
         stop('only one single metric should be provided.')
 
     if (!(metric %in% c('pcc','ccc','adj.r2','rmse')))
-        stop('unkown metric. Available metrics: pcc, ccc, adj.r2 rmse')
+        stop('unknown metric. Available metrics: pcc, ccc, adj.r2, rmse')
 
     # plot
     stats <- benchmarked$summary

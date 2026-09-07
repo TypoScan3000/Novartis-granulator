@@ -21,9 +21,9 @@
 #'@param deconvoluted Output object of the function \code{deconvolute}.
 #'
 #'@param ground_truth A matrix containing measured cell type 
-#'proportions in percentages. Samples names are inlcuded in rownames.
+#'proportions in percentages. Samples names are included in rownames.
 #'
-#'@return Returns a list containing thres elements: \itemize{
+#'@return Returns a list containing three elements: \itemize{
 #'\item{data: a list of data frames with celltype matched estimated and 
 #'predicted proportions}
 #'\item{stats: a list of data frames with regression statistics comprising 
@@ -31,9 +31,9 @@
 #'('ccc'), Coefficient of Determination ('adj.r2') and Root Mean Square Error 
 #'('rmse')}
 #'\item{summary: a data frame with summary statistics by cell type}
-#'\item{rank: ranking of deconvolution alghoritms by highest all-to-all 
+#'\item{rank: ranking of deconvolution algorithms by highest all-to-all 
 #'correlation of coefficients}
-#'\item{summay: summary statistics of regression coefficients by method, 
+#'\item{summary: summary statistics of regression coefficients by method, 
 #'signature and cell type}
 #'\item{rank: ranking of methods and signatures by highest average regression 
 #'coefficient}
@@ -59,7 +59,7 @@
 #'decon <- deconvolute(m = bulkRNAseq_ABIS, 
 #'sigMatrix = sigMatrix_ABIS_S0)
 #'
-#'# bechmark
+#'# benchmark
 #'bench <- benchmark(deconvoluted = decon, 
 #'ground_truth = groundTruth_ABIS)
 #'

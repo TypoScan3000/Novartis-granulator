@@ -7,7 +7,7 @@
 load_ABIS()
 }
 \value{
-Returns string confirming successfull loading of the data.
+Returns string confirming successful loading of the data.
 }
 \description{
 \code{load_ABIS} is used to load a demo dataset for the
@@ -23,7 +23,7 @@ in 13 cell types}
 in 11 cell types}
 \item{sigMatrix_ABIS_S3: Signature matrix for deconvolution of PBMCs
 in 9 cell types}
-\item{groundTruth_ABIS: PBMCS true cell type proprotions}
+\item{groundTruth_ABIS: PBMCS true cell type proportions}
 }
 }
 \examples{

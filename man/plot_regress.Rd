@@ -7,7 +7,7 @@
 plot_regress(benchmarked, method = "svr", signature = "sig1")
 }
 \arguments{
-\item{benchmarked}{List: output object from function \code{benchmarked}.}
+\item{benchmarked}{List: output object from function \code{benchmark}.}
 
 \item{method}{Character string with name of method to be regressed.}
 
@@ -29,7 +29,7 @@ load_ABIS()
 decon <- deconvolute(m = bulkRNAseq_ABIS, 
 sigMatrix = sigMatrix_ABIS_S0)
 
-# bechmark
+# benchmark
 bench <- benchmark(deconvoluted = decon, 
 ground_truth = groundTruth_ABIS)
 

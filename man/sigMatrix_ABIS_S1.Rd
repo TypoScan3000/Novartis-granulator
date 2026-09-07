@@ -12,7 +12,7 @@ data(sigMatrix_ABIS_S1)
 }
 \description{
 A dataset containing the TPM-normalized RNA-seq gene expression
-values for signature genes of 17 PBMCs.
+values for signature genes of 13 PBMCs.
 }
 \references{
 Monaco et al. (2019) Cell Reports 26, 1627–1640

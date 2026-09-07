@@ -27,7 +27,7 @@ obtained by \code{correlation_analysis}.
 proportions across methods in form of a heatmap or a violin plot. 
 If methods agree, cell type proportions of the same cell type should 
 by strongly correlated. For cell types with weak correlation across 
-methods, corresploding estimated cell type proportions should be 
+methods, corresponding estimated cell type proportions should be 
 interpreted with caution.
 }
 \examples{

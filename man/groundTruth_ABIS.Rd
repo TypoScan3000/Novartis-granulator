@@ -3,7 +3,7 @@
 \docType{data}
 \name{groundTruth_ABIS}
 \alias{groundTruth_ABIS}
-\title{PBMCS true cell type proprotions (ABIS dataset)}
+\title{PBMCS true cell type proportions (ABIS dataset)}
 \format{
 A matrix with 12 rows (samples) and 24 variables (cell types)
 }
@@ -14,7 +14,7 @@ A matrix with 12 rows (samples) and 24 variables (cell types)
 data(groundTruth_ABIS)
 }
 \description{
-Public dataset (GSE107011)containing the true proportions for 
+Public dataset (GSE107011) containing the true proportions for 
 all combinations of cell types (PBMCs) for 12 individuals.
 }
 \references{

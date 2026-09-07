@@ -22,7 +22,7 @@
 #'proportions across methods in form of a heatmap or a violin plot. 
 #'If methods agree, cell type proportions of the same cell type should 
 #'by strongly correlated. For cell types with weak correlation across 
-#'methods, corresploding estimated cell type proportions should be 
+#'methods, corresponding estimated cell type proportions should be 
 #'interpreted with caution.
 #'
 #'@param correlated output object from \code{correlate}
@@ -140,7 +140,7 @@ plot_correlate <- function(correlated, method="heatmap", legend=TRUE)
                     treeheight_col = 3,
                     silent=TRUE)) +
                     theme(plot.title = element_text(size = 12, face = 'bold', hjust = 0.5, margin=margin(0,0,5,0))) +
-                    ggtitle('Cell type proprotions correlation')
+                    ggtitle('Cell type proportions correlation')
         else
             g <- as.ggplot(pheatmap(mat = cor_big,
                     color = colorRampPalette(c("navy", "white", "firebrick3"))(length(breaksList)),
@@ -158,7 +158,7 @@ plot_correlate <- function(correlated, method="heatmap", legend=TRUE)
                     treeheight_col = 3,
                     silent=TRUE)) +
                     theme(plot.title = element_text(size = 12, face = 'bold', hjust = 0.5, margin=margin(0,0,5,0))) +
-                    ggtitle('Cell type proprotions correlation')
+                    ggtitle('Cell type proportions correlation')
     } else {
         stop('Choose either "boxplot" or "heatmap" as plotting option.')
     }

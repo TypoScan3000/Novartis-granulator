@@ -18,7 +18,7 @@
 #'@description \code{plot_regress} depicts the measured cell type 
 #'proportions (x-axis) vs. the estimated proportions (y-axis).
 #'
-#'@param benchmarked List: output object from function \code{benchmarked}.
+#'@param benchmarked List: output object from function \code{benchmark}.
 #'
 #'@param method Character string with name of method to be regressed.
 #'
@@ -44,7 +44,7 @@
 #'decon <- deconvolute(m = bulkRNAseq_ABIS, 
 #'sigMatrix = sigMatrix_ABIS_S0)
 #'
-#'# bechmark
+#'# benchmark
 #'bench <- benchmark(deconvoluted = decon, 
 #'ground_truth = groundTruth_ABIS)
 #'

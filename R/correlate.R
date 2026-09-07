@@ -32,11 +32,11 @@
 #'
 #'@return Returns a list encompassing two data frames: \itemize{
 #'\item{the pearson correlation of coefficients with all other coefficients}
-#'\item{summay: summary statistics of all-to-all correlation of coefficients 
+#'\item{summary: summary statistics of all-to-all correlation of coefficients 
 #'by cell type}
-#'\item{rank: ranking of deconvolution alghoritms by highest all-to-all 
+#'\item{rank: ranking of deconvolution algorithms by highest all-to-all 
 #'correlation of coefficients}
-#'\item{rank: ranking of deconvolution alghoritms by highest average 
+#'\item{rank: ranking of deconvolution algorithms by highest average 
 #'regression all-to-all correlation of coefficients}
 #'\item{combinations: combination of methods and signatures tested}
 #'}

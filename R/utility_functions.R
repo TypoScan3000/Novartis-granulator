@@ -27,7 +27,7 @@ fix_col_names <- function(matrix){
     return(matrix)
 }
 
-#'@title Extaction of overlapping  between two matrices
+#'@title Extraction of overlapping  between two matrices
 #'@description \code{\link{order_names}} finds intersecting samples between
 #'two matrices.names
 #'@param y Matrix or data.frame.
@@ -101,7 +101,7 @@ gg_color_hue <- function(vec, l=65)
 #'Reimplementation of the function \code{smean.sdl} from the package \pkg{Hmisc}.
 #'@param x numeric vector
 #'@param na.rm Boolean: indicate if NAs should be removed (default: TRUE)
-#'@return vector containg mean, lower sd, and upper sd
+#'@return vector containing mean, lower sd, and upper sd
 #'@noRd
 smean_sdl <- function(x, na.rm=TRUE)
 {

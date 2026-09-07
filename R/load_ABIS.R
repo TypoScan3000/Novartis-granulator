@@ -28,10 +28,10 @@
 #'in 11 cell types}
 #'\item{sigMatrix_ABIS_S3: Signature matrix for deconvolution of PBMCs
 #'in 9 cell types}
-#'\item{groundTruth_ABIS: PBMCS true cell type proprotions}
+#'\item{groundTruth_ABIS: PBMCS true cell type proportions}
 #'}
 #'
-#'@return Returns string confirming successfull loading of the data.
+#'@return Returns string confirming successful loading of the data.
 #'
 #'@importFrom utils data
 #'

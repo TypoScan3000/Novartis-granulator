@@ -7,7 +7,7 @@
 plot_benchmark(benchmarked, metric = "pcc")
 }
 \arguments{
-\item{benchmarked}{List: output object from function \code{benchmarked}.}
+\item{benchmarked}{List: output object from function \code{benchmark}.}
 
 \item{metric}{Character: the metric of evaluation. Options include Pearson
 Correlation Coefficient ('pcc'), Concordance Correlation Coefficient ('ccc'), 
@@ -29,11 +29,11 @@ load_ABIS()
 decon <- deconvolute(m = bulkRNAseq_ABIS, 
 sigMatrix = sigMatrix_ABIS_S0)
 
-# bechmark
+# benchmark
 bench<- benchmark(deconvoluted = decon, 
 ground_truth = groundTruth_ABIS)
 
-# plot bechmark
+# plot benchmark
 plot_benchmark(benchmarked = bench, 
 metric = 'pcc')
 
